@@ -1,0 +1,23 @@
+
+.service-container {
+  padding: 20px;
+}
+.sub-tabs {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+.tab-item {
+  padding: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.tab-item.active {
+  color: #007aff;
+  border-bottom: 2px solid #007aff;
+}
+.content-area {
+  padding: 0px;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+}

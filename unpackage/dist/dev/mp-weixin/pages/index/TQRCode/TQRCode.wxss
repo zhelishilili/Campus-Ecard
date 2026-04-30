@@ -1,0 +1,120 @@
+
+.social-security-card.data-v-cc06812d {
+	background: #1a5fdf;
+	margin: 0rpx;
+	padding: 20rpx;
+	color: white;
+	position: relative;
+}
+.social-security-card.data-v-cc06812d::after {
+	content: "";
+	position: absolute;
+	bottom: -162rpx;
+	left: 49%;
+	transform: translateX(-50%);
+	width: 120%;
+	height: 340rpx;
+	background: #1a5fdf;
+	border-radius: 50%;
+	margin: 0;
+	z-index: -1;
+}
+
+/* 顶部标题 */
+.card-header.data-v-cc06812d {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 15rpx 0;
+}
+.header-icon.data-v-cc06812d {
+	width: 35rpx;
+	height: 35rpx;
+	margin-right: 10rpx;
+}
+.title.data-v-cc06812d {
+	font-size: 28rpx;
+	font-weight: bold;
+}
+
+/* 条形码和二维码区域 */
+.code-section.data-v-cc06812d {
+	display: flex;
+	justify-content: space-between;
+	margin: 20rpx;
+	width: 100%;
+}
+.barcode-container.data-v-cc06812d {
+	width: 100%;
+	background: white;
+	border-radius: 12rpx;
+	padding: 20rpx;
+	margin: 0 40rpx 0 0;
+	box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.1);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.barcode-image.data-v-cc06812d {
+	width: 80%;
+	height: auto;
+	margin-top: 30rpx;
+}
+.barcode-number.data-v-cc06812d {
+	font-size: 24rpx;
+	color: #333;
+	margin-top: 10rpx;
+	margin-bottom: 10rpx;
+}
+.qrcode-image.data-v-cc06812d {
+	width: 50%;
+	height: auto;
+}
+.refresh-timer.data-v-cc06812d {
+	font-size: 24rpx;
+	color: #666;
+	display: flex;
+	align-items: center;
+}
+
+/* 用户信息区域 */
+.info-section.data-v-cc06812d {
+	margin: 20rpx 0;
+}
+.info-row.data-v-cc06812d {
+	display: flex;
+	justify-content: flex-first;
+	gap: 20rpx;
+	margin-left: 20rpx;
+	margin-bottom: 15rpx;
+}
+.label.data-v-cc06812d {
+	font-size: 28rpx;
+	color: rgba(255, 255, 255, 0.9);
+}
+.value.data-v-cc06812d {
+	font-size: 28rpx;
+	font-weight: 500;
+	color: white;
+}
+
+/* 底部参保地信息 */
+.card-footer.data-v-cc06812d {
+	display: flex;
+	width: 100%;
+	justify-content: space-between;
+	margin-top: 60rpx;
+	padding-top: 20rpx;
+	border-top: 1rpx solid gainsboro;
+}
+.location-label.data-v-cc06812d {
+	margin: 20rpx 0;
+	font-size: 28rpx;
+	color: black;
+}
+.location-value.data-v-cc06812d {
+	margin: 20rpx 0;
+	font-size: 28rpx;
+	font-weight: 500;
+	color: black;
+}

@@ -1,0 +1,153 @@
+
+.container.data-v-be36048f {
+		background-color: #f8f8f8;
+		min-height: 100vh;
+		padding-bottom: 80rpx;
+}
+.he.data-v-be36048f {
+		background-color: transparent;
+		display: flex;
+		justify-content: space-between;
+		padding: 10px 64rpx;
+}
+.zuo.data-v-be36048f {
+		weight: 100px;
+		height: 20px;
+}
+.header1.data-v-be36048f {
+		display: inline-flex;
+		/* 让容器根据内容大小自动调整宽高 */
+		align-items: center;
+		border: 1px solid #007bff;
+		background-color: rgba(0, 123, 255, 0.1);
+		color: #007bff;
+		padding: 10rpx 10rpx;
+		/* 给容器适当的内边距 */
+		margin-top: 10rpx;
+}
+.header1 image.data-v-be36048f {
+		width: 40rpx;
+		height: 40rpx;
+		margin-right: 10rpx;
+		/* 图片和文字之间的间距 */
+}
+.back-button.data-v-be36048f {
+		margin-right: 15px;
+		font-size: 16px;
+}
+.title-wrapper.data-v-be36048f {
+		text-align: center;
+		padding: 20rpx;
+		word-break: break-word;
+}
+.main-title.data-v-be36048f {
+		font-size: 27px;
+		color: #333;
+		font-weight: bold;
+}
+.title.data-v-be36048f {
+		font-size: 18px;
+		font-weight: bold;
+}
+.content.data-v-be36048f {
+		padding: 20px;
+		margin: 20rpx;
+		background-color: white;
+}
+.section.data-v-be36048f {
+		margin-bottom: 20px;
+		background-color: white;
+		border-radius: 8px;
+		padding: 15px;
+}
+.section-title.data-v-be36048f {
+		font-size: 16px;
+		font-weight: bold;
+		margin-bottom: 10px;
+		color: #333;
+}
+.info-section.data-v-be36048f {
+		text-align: center;
+		background-color: white;
+		padding: 15px;
+		border-radius: 8px;
+		margin-bottom: 20px;
+}
+.info-item.data-v-be36048f {
+		font-size: 14px;
+		color: #666;
+		margin-bottom: 5px;
+		margin-right: 60rpx;
+}
+.sub-section.data-v-be36048f {
+		margin-bottom: 15px;
+}
+.sub-title.data-v-be36048f {
+		font-size: 14px;
+		font-weight: bold;
+		margin-bottom: 5px;
+		color: #333;
+}
+.section-content.data-v-be36048f {
+		font-size: 14px;
+		line-height: 1.6;
+		color: #666;
+}
+.award-item.data-v-be36048f {
+		font-size: 14px;
+		color: #666;
+		margin-bottom: 5px;
+}
+.contact-item.data-v-be36048f {
+		font-size: 14px;
+		color: #666;
+		margin-bottom: 5px;
+}
+.action-section.data-v-be36048f {
+		position: fixed;
+		bottom: 0;
+		left: 0;
+		right: 0;
+		display: flex;
+		justify-content: center;
+		padding: 16px;
+		background-color: transparent;
+		/* 可选：背景色，避免内容透上来 */
+		z-index: 999;
+}
+.register-btn.data-v-be36048f {
+		width: 160rpx;
+		height: 48rpx;
+		line-height: 48rpx;
+		background-color: #007aff;
+		color: white;
+		border-radius: 24px;
+		font-size: 16px;
+		border: none;
+}
+.register-btn.registered.data-v-be36048f {
+		background-color: #ccc;
+}
+	
+	/* 浮动删除按钮 */
+.action-section.data-v-be36048f {
+		position: fixed;
+		bottom: 0;
+		left: 0;
+		right: 0;
+		display: flex;
+		justify-content: center;
+		padding: 16px;
+		background-color: transparent;
+		z-index: 999;
+}
+.delete-btn.data-v-be36048f {
+		width: 160rpx;
+		height: 48rpx;
+		line-height: 48rpx;
+		background-color: red;
+		color: white;
+		border-radius: 24px;
+		font-size: 16px;
+		border: none;
+}

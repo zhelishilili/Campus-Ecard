@@ -1,0 +1,1 @@
+{"version":3,"file":"enroll.js","sources":["../../../../HBuilderX/plugins/uniapp-cli-vite/uniPage:/cGFnZXMvc2VydmljZS9lbnJvbGwvZW5yb2xsLnZ1ZQ"],"sourcesContent":["import MiniProgramPage from 'F:/uni-app-hbuilder/card/card/SSCa/pages/service/enroll/enroll.vue'\nwx.createPage(MiniProgramPage)"],"names":["MiniProgramPage"],"mappings":";;AACA,GAAG,WAAWA,OAAe,eAAA;"}

@@ -1,0 +1,69 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/service/service",
+    "pages/message/message",
+    "pages/profile/profile",
+    "pages/service/enroll/enroll",
+    "pages/service/sign-in/sign-in",
+    "pages/service/activity/activity",
+    "pages/service/timetable/timetable",
+    "pages/service/dining/dining",
+    "pages/index/userLogin/userLogin",
+    "pages/index/scanCode/scanCode",
+    "pages/index/TQRCode/TQRCode",
+    "pages/service/enroll/cardId/cardId",
+    "pages/service/enroll/peo/peo",
+    "pages/service/enroll/singSong/singSong",
+    "pages/service/activity/newAct/newAct",
+    "pages/message/syMes1/syMes1",
+    "pages/message/syMes2/syMes2",
+    "pages/message/syMes3/syMes3",
+    "pages/message/syMes4/syMes4",
+    "pages/profile/proDetails/proDetails",
+    "pages/service/sign-in/daoCard/daoCard",
+    "pages/service/sign-in/daoSing/daoSing",
+    "pages/service/sign-in/daoPeo/daoPeo",
+    "pages/service/activity/delPeo/delPeo",
+    "pages/service/activity/delCard/delCard",
+    "pages/service/activity/delSing/delSing"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarBackgroundColor": "#007bff",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#666666",
+    "selectedColor": "#007AFF",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/images/ant-home1.png",
+        "selectedIconPath": "static/images/ant-home2.png"
+      },
+      {
+        "pagePath": "pages/service/service",
+        "text": "服务",
+        "iconPath": "static/images/ant-compass2.png",
+        "selectedIconPath": "static/images/ant-compass1.png"
+      },
+      {
+        "pagePath": "pages/message/message",
+        "text": "消息",
+        "iconPath": "static/images/ant-message2.png",
+        "selectedIconPath": "static/images/ant-message1.png"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的",
+        "iconPath": "static/images/ant-user2.png",
+        "selectedIconPath": "static/images/ant-user1.png"
+      }
+    ]
+  },
+  "usingComponents": {}
+}

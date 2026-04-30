@@ -1,0 +1,195 @@
+
+.container {
+		background-color: #ffffff;
+		padding: 20px;
+		padding-bottom: 80rpx;
+		font-family: Arial, sans-serif;
+}
+
+	/* 返回栏样式 */
+.he {
+		background-color: transparent;
+		display: flex;
+		justify-content: space-between;
+		padding: 10px 64rpx;
+}
+.zuo {
+		width: 100px;
+		height: 20px;
+}
+.header1 {
+		display: inline-flex;
+		align-items: center;
+		border: 1px solid #007bff;
+		background-color: rgba(0, 123, 255, 0.1);
+		color: #007bff;
+		padding: 10rpx 20rpx;
+		margin-top: 10rpx;
+}
+.header1 image {
+		width: 40rpx;
+		height: 40rpx;
+		margin-right: 10rpx;
+}
+.back-button {
+		font-size: 16px;
+		color: #007bff;
+}
+
+	/* 主标题居中 */
+.title-center {
+		text-align: center;
+		word-break: break-word;
+		padding: 0 30rpx;
+		margin-bottom: 20px;
+}
+.main-title {
+		font-size: 27px;
+		color: #333;
+		font-weight: bold;
+}
+
+	/* 内容区通用样式 */
+.content {
+		line-height: 1.6;
+		margin-left: 32rpx;
+}
+
+	/* 信息栏：发布时间 + 浏览量（两端对齐） */
+.info-section {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		padding: 0 30rpx;
+		margin-bottom: 25px;
+}
+.info-item {
+		font-size: 14px;
+		color: #666;
+}
+
+	/* 每个 section 块 */
+.section {
+		margin-bottom: 25px;
+}
+.section-title {
+		font-size: 16px;
+		font-weight: bold;
+		color: #000;
+		margin-bottom: 8px;
+}
+.section-content {
+		font-size: 14px;
+		color: #333;
+		line-height: 1.5;
+}
+
+	/* 亮点列表 */
+.highlight-list {
+		padding-left: 20px;
+}
+.highlight-item {
+		font-size: 14px;
+		color: #333;
+		margin-bottom: 5px;
+}
+
+	/* 联系方式 */
+.contact-item {
+		font-size: 14px;
+		color: #666;
+		margin-bottom: 5px;
+}
+
+	/* 浮动报名按钮 */
+.action-section {
+		position: fixed;
+		bottom: 0;
+		left: 0;
+		right: 0;
+		display: flex;
+		justify-content: center;
+		padding: 16px;
+		background-color: transparent;
+		z-index: 999;
+}
+.button-group {
+		display: flex;
+		justify-content: center;
+		gap: 20rpx;
+		/* 两个按钮之间的间距 */
+}
+.btn-primary {
+		width: 220rpx;
+		/* 可根据需要调整 */
+		height: 80rpx;
+		line-height: 80rpx;
+		background-color: #007aff;
+		color: white;
+		border-radius: 40px;
+		font-size: 28rpx;
+		border: none;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+}
+
+	/* 如果需要悬停效果（H5）可加 */
+.btn-primary:active {
+		background-color: #0066cc;
+}
+.container {
+		padding: 0;
+		background-color: #f8f8f8;
+		min-height: 100vh;
+}
+.activity-list {
+		padding: 25rpx;
+}
+.activity-item {
+		display: flex;
+		align-items: center;
+		background-color: #fff;
+		border-radius: 15rpx;
+		padding: 30rpx 25rpx;
+		margin-bottom: 20rpx;
+		box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.04);
+}
+.activity-left {
+		margin-right: 25rpx;
+}
+.activity-image {
+		width: 100rpx;
+		height: 100rpx;
+		border-radius: 50rpx;
+}
+.activity-middle {
+		flex: 1;
+}
+.activity-name {
+		font-size: 32rpx;
+		font-weight: bold;
+		color: #333;
+		display: block;
+}
+.activity-right {
+		margin-left: 20rpx;
+}
+.arrow {
+		font-size: 48rpx;
+		color: #ccc;
+		font-weight: bold;
+}
+.activity-item:active {
+		background-color: #f5f5f5;
+		transform: scale(0.98);
+		transition: all 0.1s ease;
+}
+.scan-code-btn {
+		background-color: #007aff;
+		color: white;
+}
+.qr-code-btn {
+		background-color: #007aff;
+		color: white;
+}

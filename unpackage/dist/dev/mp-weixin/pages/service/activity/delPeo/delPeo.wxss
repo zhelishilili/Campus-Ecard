@@ -1,0 +1,124 @@
+
+.container {
+		background-color: #ffffff;
+		padding: 20px;
+		padding-bottom: 80rpx;
+		font-family: Arial, sans-serif;
+}
+
+	/* 返回栏样式 */
+.he {
+		background-color: transparent;
+		display: flex;
+		justify-content: space-between;
+		padding: 10px 64rpx;
+}
+.zuo {
+		width: 100px;
+		height: 20px;
+}
+.header1 {
+		display: inline-flex;
+		align-items: center;
+		border: 1px solid #007bff;
+		background-color: rgba(0, 123, 255, 0.1);
+		color: #007bff;
+		padding: 10rpx 20rpx;
+		margin-top: 10rpx;
+}
+.header1 image {
+		width: 40rpx;
+		height: 40rpx;
+		margin-right: 10rpx;
+}
+.back-button {
+		font-size: 16px;
+		color: #007bff;
+}
+
+	/* 主标题居中 */
+.title-center {
+		text-align: center;
+		word-break: break-word;
+		padding: 0 30rpx;
+		margin-bottom: 20px;
+}
+.main-title {
+		font-size: 27px;
+		color: #333;
+		font-weight: bold;
+}
+
+	/* 内容区通用样式 */
+.content {
+		line-height: 1.6;
+}
+
+	/* 信息栏：发布时间 + 浏览量（两端对齐） */
+.info-section {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		padding: 0 30rpx;
+		margin-bottom: 25px;
+}
+.info-item {
+		font-size: 14px;
+		color: #666;
+}
+
+	/* 每个 section 块 */
+.section {
+		margin-bottom: 25px;
+}
+.section-title {
+		font-size: 16px;
+		font-weight: bold;
+		color: #000;
+		margin-bottom: 8px;
+}
+.section-content {
+		font-size: 14px;
+		color: #333;
+		line-height: 1.5;
+}
+
+	/* 亮点列表 */
+.highlight-list {
+		padding-left: 20px;
+}
+.highlight-item {
+		font-size: 14px;
+		color: #333;
+		margin-bottom: 5px;
+}
+
+	/* 联系方式 */
+.contact-item {
+		font-size: 14px;
+		color: #666;
+		margin-bottom: 5px;
+}
+
+	/* 浮动删除按钮 */
+.action-section {
+		position: fixed;
+		bottom: 0;
+		left: 0;
+		right: 0;
+		display: flex;
+		justify-content: center;
+		padding: 16px;
+		background-color: transparent;
+		z-index: 999;
+}
+.delete-btn {
+		width: 160rpx;
+		height: 48rpx;
+		line-height: 48rpx;
+		background-color: red;
+		color: white;
+		border-radius: 24px;
+		font-size: 16px;
+		border: none;
+}

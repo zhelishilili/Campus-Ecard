@@ -1,0 +1,99 @@
+
+.container.data-v-dd383ca2 {
+		font-family: Arial, sans-serif;
+		background-color: #f8f8f8;
+}
+.header.data-v-dd383ca2 {
+		background-color: #007bff;
+		color: #fff;
+		padding: 16px;
+		text-align: center;
+}
+.user-info.data-v-dd383ca2 {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		padding: 32rpx 128rpx 16rpx 64rpx;
+		background-color: #fff;
+		margin-bottom: 16rpx;
+		border-radius: 16rpx;
+}
+.user-info-img.data-v-dd383ca2 {
+		display: flex;
+		flex-direction: row;
+		align-items: center;
+}
+.shang.data-v-dd383ca2 {
+		padding: 16rpx 32rpx;
+		background-color: #fff;
+		margin-bottom: 16rpx;
+		border-radius: 16rpx;
+}
+.zhong.data-v-dd383ca2 {
+		padding: 16rpx 32rpx;
+		background-color: #fff;
+		margin-bottom: 16rpx;
+		border-radius: 16rpx;
+}
+.xia.data-v-dd383ca2 {
+		padding: 16rpx 32rpx;
+		background-color: #fff;
+		margin-bottom: 16rpx;
+		border-radius: 16rpx;
+}
+.erIcon.data-v-dd383ca2 {
+		width: 80rpx;
+		height: 80rpx;
+		z-index: 1;
+}
+.avatar.data-v-dd383ca2 {
+		width: 64px;
+		height: 64px;
+		border-radius: 50%;
+}
+.name.data-v-dd383ca2 {
+		margin-left: 16px;
+		font-size: 18px;
+		font-weight: bold;
+}
+.settings-button.data-v-dd383ca2 {
+		background-color: #007bff;
+		color: #fff;
+		padding: 8px 16px;
+		border-radius: 4px;
+}
+.function-item.data-v-dd383ca2 {
+		display: flex;
+		justify-content: space-between;
+		padding: 12px 0;
+}
+.status.data-v-dd383ca2 {
+		color: red;
+}
+.footer.data-v-dd383ca2 {
+		position: fixed;
+		bottom: 0;
+		left: 0;
+		right: 0;
+		display: flex;
+		justify-content: space-around;
+		background-color: #fff;
+		padding: 16px 0;
+		box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
+}
+.nav-item.data-v-dd383ca2 {
+		font-size: 14px;
+}
+.nav-item.active.data-v-dd383ca2 {
+		color: #007bff;
+}
+
+	/* 新增退出按钮样式 */
+.logout-button.data-v-dd383ca2 {
+		background-color: #ff4d4f;
+		color: white;
+		padding: 8px 8px;
+		border-radius: 4px;
+		font-size: 14px;
+		margin: 0 16rpx;
+}

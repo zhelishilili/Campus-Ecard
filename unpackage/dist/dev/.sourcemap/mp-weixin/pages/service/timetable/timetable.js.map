@@ -1,0 +1,1 @@
+{"version":3,"file":"timetable.js","sources":["../../../../HBuilderX/plugins/uniapp-cli-vite/uniPage:/cGFnZXMvc2VydmljZS90aW1ldGFibGUvdGltZXRhYmxlLnZ1ZQ"],"sourcesContent":["import MiniProgramPage from 'F:/uni-app-hbuilder/card/card/SSCa/pages/service/timetable/timetable.vue'\nwx.createPage(MiniProgramPage)"],"names":["MiniProgramPage"],"mappings":";;AACA,GAAG,WAAWA,UAAe,eAAA;"}

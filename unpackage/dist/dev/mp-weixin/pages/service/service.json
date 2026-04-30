@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "社保卡校园一卡通",
+  "usingComponents": {
+    "activity": "./activity/activity",
+    "dining": "./dining/dining",
+    "enroll": "./enroll/enroll",
+    "sign-in": "./sign-in/sign-in",
+    "timetable": "./timetable/timetable"
+  }
+}

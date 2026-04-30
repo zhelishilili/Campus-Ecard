@@ -1,0 +1,228 @@
+
+.scan-container.data-v-10a2632b {
+  height: 100vh;
+  background: #000;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 顶部导航栏 */
+.scan-header.data-v-10a2632b {
+  height: 120rpx;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30rpx;
+  color: white;
+  position: relative;
+  z-index: 10;
+}
+.header-left.data-v-10a2632b, .header-right.data-v-10a2632b {
+  display: flex;
+  align-items: center;
+}
+.back-icon.data-v-10a2632b {
+  font-size: 50rpx;
+  margin-right: 10rpx;
+}
+.back-text.data-v-10a2632b, .album-text.data-v-10a2632b {
+  font-size: 32rpx;
+}
+.header-title.data-v-10a2632b {
+  font-size: 36rpx;
+  font-weight: bold;
+}
+
+/* 扫描区域 */
+.scan-area.data-v-10a2632b {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.scan-frame.data-v-10a2632b {
+  width: 500rpx;
+  height: 500rpx;
+  border: 2rpx solid rgba(255, 255, 255, 0.3);
+  position: relative;
+  margin-bottom: 60rpx;
+}
+.frame-corner.data-v-10a2632b {
+  position: absolute;
+  width: 60rpx;
+  height: 60rpx;
+  border-color: #1a5fdf;
+  border-width: 4rpx;
+}
+.top-left.data-v-10a2632b {
+  top: -2rpx;
+  left: -2rpx;
+  border-top-style: solid;
+  border-left-style: solid;
+  border-right: none;
+  border-bottom: none;
+}
+.top-right.data-v-10a2632b {
+  top: -2rpx;
+  right: -2rpx;
+  border-top-style: solid;
+  border-right-style: solid;
+  border-left: none;
+  border-bottom: none;
+}
+.bottom-left.data-v-10a2632b {
+  bottom: -2rpx;
+  left: -2rpx;
+  border-bottom-style: solid;
+  border-left-style: solid;
+  border-top: none;
+  border-right: none;
+}
+.bottom-right.data-v-10a2632b {
+  bottom: -2rpx;
+  right: -2rpx;
+  border-bottom-style: solid;
+  border-right-style: solid;
+  border-top: none;
+  border-left: none;
+}
+.scan-line.data-v-10a2632b {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 4rpx;
+  background: linear-gradient(90deg, transparent, #1a5fdf, transparent);
+  animation: scanLine-10a2632b 2s linear infinite;
+}
+@keyframes scanLine-10a2632b {
+0% { top: 0;
+}
+100% { top: 100%;
+}
+}
+.scan-tips.data-v-10a2632b {
+  text-align: center;
+}
+.tips-text.data-v-10a2632b {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 28rpx;
+}
+
+/* 底部操作区 */
+.scan-footer.data-v-10a2632b {
+  height: 200rpx;
+  background: rgba(0, 0, 0, 0.8);
+  padding: 30rpx;
+}
+.footer-buttons.data-v-10a2632b {
+  display: flex;
+  justify-content: space-around;
+}
+.footer-btn.data-v-10a2632b {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.btn-icon.data-v-10a2632b {
+  font-size: 60rpx;
+  margin-bottom: 15rpx;
+  transition: transform 0.3s;
+}
+.btn-icon.active.data-v-10a2632b {
+  color: #1a5fdf;
+}
+.footer-btn:active .btn-icon.data-v-10a2632b {
+  transform: scale(0.9);
+}
+.btn-text.data-v-10a2632b {
+  color: white;
+  font-size: 24rpx;
+}
+
+/* 结果弹窗 */
+.result-modal.data-v-10a2632b {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1000;
+}
+.modal-mask.data-v-10a2632b {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+.modal-content.data-v-10a2632b {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80%;
+  background: white;
+  border-radius: 20rpx;
+  overflow: hidden;
+}
+.modal-header.data-v-10a2632b {
+  padding: 40rpx;
+  border-bottom: 2rpx solid #f0f0f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.modal-title.data-v-10a2632b {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+}
+.close-btn.data-v-10a2632b {
+  font-size: 40rpx;
+  color: #999;
+}
+.modal-body.data-v-10a2632b {
+  padding: 40rpx;
+}
+.result-content.data-v-10a2632b {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+.result-type.data-v-10a2632b {
+  font-size: 28rpx;
+  color: #666;
+}
+.result-data.data-v-10a2632b {
+  font-size: 30rpx;
+  color: #333;
+  word-break: break-all;
+}
+.result-time.data-v-10a2632b {
+  font-size: 24rpx;
+  color: #999;
+}
+.modal-footer.data-v-10a2632b {
+  padding: 30rpx;
+  display: flex;
+  gap: 20rpx;
+}
+.modal-btn.data-v-10a2632b {
+  flex: 1;
+  height: 80rpx;
+  border: none;
+  border-radius: 40rpx;
+  font-size: 28rpx;
+}
+.modal-btn.secondary.data-v-10a2632b {
+  background: #f0f0f0;
+  color: #666;
+}
+.modal-btn.primary.data-v-10a2632b {
+  background: #1a5fdf;
+  color: white;
+}

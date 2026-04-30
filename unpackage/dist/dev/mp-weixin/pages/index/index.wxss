@@ -1,0 +1,142 @@
+
+.app {
+		font-family: Arial, sans-serif;
+}
+.header {
+		background-color: #007bff;
+		color: #fff;
+		padding: 0;
+}
+.content {
+		padding: 16px;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+}
+.title-container {
+		display: flex;
+		flex-direction: column;
+		align-items: flex-start;
+}
+.title {
+		font-size: 18px;
+		font-weight: bold;
+}
+.login-prompt {
+		width: 100%;
+}
+.prompt-image {
+		width: 100%;
+		height: auto;
+		border-radius: 10rpx;
+}
+.prompt-image image {
+		width: 100%;
+		object-fit: cover;
+}
+.subtitle {
+		font-size: 14px;
+		margin-top: 4px;
+}
+.user-info {
+		display: flex;
+		align-items: center;
+}
+.avatar {
+		width: 64px;
+		height: 64px;
+		border-radius: 50%;
+}
+.info {
+		margin-left: 16px;
+}
+
+	/* 登录后 */
+.user-info {
+		width: 100%;
+}
+.image-container {
+		width: 100%;
+		height: auto;
+		border-radius: 10rpx;
+}
+.image-container image {
+		width: 100%;
+		object-fit: cover;
+}
+
+	/* 二维码区 */
+.qr-buttons {
+		display: flex;
+		justify-content: space-around;
+}
+.codeButton,
+	.TQRButton {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		width: 80px;
+		height: 80px;
+		margin-bottom: 20rpx;
+}
+.codeImage,
+	.TQRImage {
+		width: 60px;
+		height: 60px;
+		margin-bottom: 5px;
+}
+.codeImage image,
+	.TQRImage image {
+		width: 100%;
+		height: 100%;
+}
+.codeText {
+		font-size: 14px;
+		color: #fff;
+}
+
+	/* 核心功能区 */
+.menu {
+		margin-left: 128rpx;
+/* 		padding: 16px 0; */
+		/* margin: 0 64rpx; */
+		/* width: 100vh; */
+}
+.menu-row {
+		display: flex;
+		justify-content: space-around;
+		margin-bottom: 20px;
+}
+.menu-item {
+		display: flex;
+		align-items: center;
+		width: 140px;
+		height: 50px;
+		background-color: transparent;
+		border-radius: 8px;
+		padding: 8px;
+}
+.menu-icon {
+		width: 32px;
+		height: 32px;
+		margin-right: 10px;
+}
+.menu-text {
+		font-size: 16px;
+		color: #333;
+		font-weight: 500;
+}
+
+	/* 轮播图 */
+.carousel {
+		width: 100%;
+		overflow: hidden;
+}
+swiper {
+		width: 100%;
+		height: 200px;
+}
+.swiper-image {
+		width: 100%;
+		height: 100%;
+}

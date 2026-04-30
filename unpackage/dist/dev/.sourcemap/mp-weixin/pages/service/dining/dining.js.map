@@ -1,0 +1,1 @@
+{"version":3,"file":"dining.js","sources":["../../../../HBuilderX/plugins/uniapp-cli-vite/uniPage:/cGFnZXMvc2VydmljZS9kaW5pbmcvZGluaW5nLnZ1ZQ"],"sourcesContent":["import MiniProgramPage from 'F:/uni-app-hbuilder/card/card/SSCa/pages/service/dining/dining.vue'\nwx.createPage(MiniProgramPage)"],"names":["MiniProgramPage"],"mappings":";;AACA,GAAG,WAAWA,OAAe,eAAA;"}

@@ -1,0 +1,82 @@
+
+.container {
+		padding: 0;
+		background-color: white;
+		/* 白色背景 */
+		min-height: 100vh;
+		padding-bottom: 100rpx;
+}
+
+	/* 活动列表 */
+.activity-list {
+		padding: 30rpx;
+}
+.activity-item {
+		display: flex;
+		align-items: center;
+		background-color: #fff;
+		border-radius: 15rpx;
+		padding: 30rpx 25rpx;
+		margin-bottom: 20rpx;
+}
+.activity-left {
+		margin-right: 25rpx;
+}
+.activity-image {
+		width: 100rpx;
+		height: 100rpx;
+		border-radius: 50rpx;
+}
+.activity-middle {
+		flex: 1;
+}
+.activity-name {
+		font-size: 32rpx;
+		font-weight: bold;
+		color: #333;
+		display: block;
+		margin-bottom: 5rpx;
+}
+.activity-desc {
+		font-size: 26rpx;
+		color: #666;
+}
+.activity-right {
+		margin-left: 20rpx;
+}
+.arrow {
+		font-size: 48rpx;
+		color: #ccc;
+		font-weight: bold;
+}
+.activity-item:active {
+		background-color: #f5f5f5;
+		transform: scale(0.98);
+		transition: all 0.1s ease;
+}
+
+	/* 创建活动按钮 */
+.create-activity-btn {
+		position: fixed;
+		right: 30rpx;
+		bottom: 120rpx;
+		background: linear-gradient(135deg, #007AFF, #0056CC);
+		color: white;
+		padding: 20rpx 25rpx;
+		border-radius: 50rpx;
+		display: flex;
+		align-items: center;
+		box-shadow: 0 8rpx 25rpx rgba(0, 122, 255, 0.3);
+		z-index: 99;
+}
+.btn-icon {
+		font-size: 36rpx;
+		font-weight: bold;
+		margin-right: 10rpx;
+}
+.btn-text {
+		font-size: 28rpx;
+}
+.create-activity-btn:active {
+		transform: scale(0.95);
+}
